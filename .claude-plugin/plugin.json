@@ -1,0 +1,19 @@
+{
+  "name": "skills",
+  "version": "0.1.0",
+  "description": "Portable engineering skills by Adarsh Mishra.",
+  "author": {
+    "name": "Adarsh Mishra",
+    "url": "https://github.com/RealAdarsh"
+  },
+  "homepage": "https://github.com/RealAdarsh/skills",
+  "repository": "https://github.com/RealAdarsh/skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "rust",
+    "jujutsu",
+    "technical-writing"
+  ],
+  "skills": "./skills/"
+}

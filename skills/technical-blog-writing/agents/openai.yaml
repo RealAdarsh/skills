@@ -1,0 +1,4 @@
+interface:
+  display_name: "Technical Blog Writing"
+  short_description: "Evidence-led technical articles for developers"
+  default_prompt: "Use $technical-blog-writing to turn these engineering notes into a clear, accurate technical article."

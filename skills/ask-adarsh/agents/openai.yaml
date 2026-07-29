@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ask Adarsh"
+  short_description: "Find the right RealAdarsh skill and workflow"
+  default_prompt: "Use $ask-adarsh to recommend the best RealAdarsh skill for this task."

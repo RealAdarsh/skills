@@ -1,0 +1,38 @@
+{
+  "name": "skills",
+  "version": "0.1.0",
+  "description": "Adarsh Mishra's portable agent skills for systems engineering and technical workflows.",
+  "author": {
+    "name": "Adarsh Mishra",
+    "url": "https://github.com/RealAdarsh"
+  },
+  "homepage": "https://github.com/RealAdarsh/skills",
+  "repository": "https://github.com/RealAdarsh/skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "codex",
+    "rust",
+    "jujutsu",
+    "technical-writing"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Adarsh Skills",
+    "shortDescription": "Portable engineering workflows by Adarsh",
+    "longDescription": "Reusable agent skills for C++ to Rust migrations, Jujutsu workflows, technical writing, and task routing.",
+    "developerName": "Adarsh Mishra",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/RealAdarsh/skills",
+    "defaultPrompt": [
+      "Ask Adarsh which skill fits this task.",
+      "Plan a safe C++ to Rust migration.",
+      "Use Jujutsu for this version-control task."
+    ],
+    "brandColor": "#DEA584"
+  }
+}
