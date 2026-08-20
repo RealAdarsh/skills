@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reuse First"
+  short_description: "Reuse fitting code before adding more"
+  default_prompt: "Use $reuse-first to implement this change by evaluating existing repository capabilities before adding new code."

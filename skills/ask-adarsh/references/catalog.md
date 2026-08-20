@@ -18,6 +18,12 @@
 - Use for: Status, history editing, bookmarks, remote synchronization, conflicts, recovery, workspaces, and colocated Git repositories.
 - Avoid for: Git-only repositories unless the user is evaluating or adopting Jujutsu.
 
+## reuse-first
+
+- Purpose: Reuse appropriate code and repository conventions before introducing new implementations, abstractions, or comments.
+- Use for: Feature work, bug fixes, refactors, migrations, and review-driven edits in an existing repository.
+- Avoid for: Greenfield work without an existing codebase or requests that only inspect or explain code without changing it.
+
 ## technical-blog-writing
 
 - Purpose: Plan, draft, and verify developer-focused technical content.

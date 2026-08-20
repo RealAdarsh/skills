@@ -11,6 +11,7 @@ The skills follow the open Agent Skills format: each skill is a directory contai
 | [`ask-adarsh`](skills/ask-adarsh/) | Recommend the best skill or sequence for a task |
 | [`cpp-to-rust-port`](skills/cpp-to-rust-port/) | Migrate C and C++ code to production-grade Rust |
 | [`jj`](skills/jj/) | Perform agent-safe Jujutsu version-control workflows |
+| [`reuse-first`](skills/reuse-first/) | Reuse fitting code and avoid unnecessary implementation layers |
 | [`technical-blog-writing`](skills/technical-blog-writing/) | Plan, draft, and verify developer-focused technical articles |
 
 ## Install

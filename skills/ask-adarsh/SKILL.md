@@ -1,6 +1,6 @@
 ---
 name: ask-adarsh
-description: Recommend the best skill or sequence from the RealAdarsh skills collection. Use when the user asks which Adarsh skill fits a task, wants help choosing between available workflows, needs an invocation example, or describes a task that may span C++ to Rust migration, Jujutsu version control, and technical blog writing.
+description: Recommend the best skill or sequence from the RealAdarsh skills collection. Use when the user asks which Adarsh skill fits a task, wants help choosing between available workflows, needs an invocation example, or describes a task that may span existing-code reuse, C++ to Rust migration, Jujutsu version control, and technical blog writing.
 ---
 
 # Ask Adarsh
@@ -23,10 +23,11 @@ Route a task to the smallest useful skill set. Do not invent a skill merely to m
 
 Use these routing defaults:
 
+- Route feature work, bug fixes, refactors, migrations, and review-driven edits in an existing repository to `reuse-first` when finding and evaluating reusable code is the main need.
 - Route codebase migration, FFI transition, parity testing, and idiomatic Rust redesign to `cpp-to-rust-port`.
 - Route Jujutsu repositories, colocated Git/Jujutsu work, change graph edits, bookmarks, and recovery to `jj`.
 - Route engineering articles, tutorials, benchmarks, postmortems, and architecture writing to `technical-blog-writing`.
-- Combine skills only when the user genuinely needs both activities. For example, migrate with `cpp-to-rust-port`, manage changes with `jj`, then publish the lessons with `technical-blog-writing`.
+- Combine skills only when the user genuinely needs both activities. For example, apply `reuse-first` while migrating with `cpp-to-rust-port`, manage the changes with `jj`, then publish the lessons with `technical-blog-writing`.
 
 ## Respond Compactly
 
