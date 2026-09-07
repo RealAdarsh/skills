@@ -1,0 +1,4 @@
+interface:
+  display_name: "PR Review"
+  short_description: "Review regressions and explain changes visually"
+  default_prompt: "Use $pr-review to investigate regressions, explain consequential behavior changes visually, and give me a focused route through the code."
