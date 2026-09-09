@@ -1,0 +1,4 @@
+interface:
+  display_name: "Understand PR"
+  short_description: "Understand the context and before/after of a PR"
+  default_prompt: "Use $understand-pr to explain this change assuming I lack context: teach me the relevant system, walk through the same scenario before and after, explain the motivation, and guide me through the important code and tests."

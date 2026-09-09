@@ -18,11 +18,11 @@
 - Use for: Status, history editing, bookmarks, remote synchronization, conflicts, recovery, workspaces, and colocated Git repositories.
 - Avoid for: Git-only repositories unless the user is evaluating or adopting Jujutsu.
 
-## pr-review
+## understand-pr
 
-- Purpose: Explain code changes, guide the reviewer through consequential code, and investigate actionable regressions with source-backed findings.
-- Use for: Pull requests, branch or Jujutsu diffs, visual change walkthroughs, and behavioral parity reviews.
-- Avoid for: General architecture audits or implementation tasks without a review request.
+- Purpose: Build missing system context and explain motivation, previous behavior, new behavior, and consequences with source-backed examples and a reading route.
+- Use for: Understanding unfamiliar pull requests, branch or Jujutsu diffs, and walking through behavior or responsibility changes.
+- Avoid for: Standalone bug hunts, approval decisions, general architecture audits, or implementation tasks.
 
 ## reuse-first
 
