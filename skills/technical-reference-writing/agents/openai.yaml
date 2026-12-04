@@ -1,0 +1,4 @@
+interface:
+  display_name: "Technical Reference Writing"
+  short_description: "Write clear, verified technical reference documents"
+  default_prompt: "Use $technical-reference-writing to turn this material into a clear reference for the intended audience, verify the claims, explain with concrete examples, and remove repetition before delivery."
