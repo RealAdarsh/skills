@@ -35,3 +35,9 @@
 - Purpose: Plan, draft, and verify developer-focused technical content.
 - Use for: Tutorials, deep dives, architecture articles, benchmarks, comparisons, and postmortems.
 - Avoid for: Marketing copy, unsupported claims, or general prose without a technical audience.
+
+## technical-reference-writing
+
+- Purpose: Turn verified technical material into a reusable explanation for a known audience.
+- Use for: System reference documents, terminology guides, product-behavior comparisons, and clarity or repetition reviews of existing explainers.
+- Avoid for: Narrative articles, meeting minutes, design proposals, and format-only document conversions.

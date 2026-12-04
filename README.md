@@ -14,6 +14,7 @@ The skills follow the open Agent Skills format: each skill is a directory contai
 | [`understand-pr`](skills/understand-pr/) | Understand system context, motivation, and behavior before and after a change |
 | [`reuse-first`](skills/reuse-first/) | Reuse fitting code and avoid unnecessary implementation layers |
 | [`technical-blog-writing`](skills/technical-blog-writing/) | Plan, draft, and verify developer-focused technical articles |
+| [`technical-reference-writing`](skills/technical-reference-writing/) | Explain verified system behavior with concrete examples and concise reference documents |
 
 ## Install
 
