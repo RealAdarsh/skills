@@ -6,6 +6,12 @@
 - Use for: Skill discovery, workflow selection, and invocation guidance.
 - Avoid for: Performing a specialized task when the correct skill is already clear.
 
+## catch-up
+
+- Purpose: Rebuild context on unfinished work from durable evidence, decide whether it is still needed, and summarize what is done, what is left, and the next step.
+- Use for: Returning to a branch, change, pull request, or issue after time away or after switching agents.
+- Avoid for: Explaining an unfamiliar pull request in depth (use `understand-pr`) or performing the remaining work.
+
 ## cpp-to-rust-port
 
 - Purpose: Migrate C and C++ systems to production-grade Rust while preserving behavior, safety, and performance.

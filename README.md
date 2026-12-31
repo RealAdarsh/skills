@@ -9,6 +9,7 @@ The skills follow the open Agent Skills format: each skill is a directory contai
 | Skill | Purpose |
 | --- | --- |
 | [`ask-adarsh`](skills/ask-adarsh/) | Recommend the best skill or sequence for a task |
+| [`catch-up`](skills/catch-up/) | Recover context on unfinished work and decide the next step |
 | [`cpp-to-rust-port`](skills/cpp-to-rust-port/) | Migrate C and C++ code to production-grade Rust |
 | [`jj`](skills/jj/) | Perform agent-safe Jujutsu version-control workflows |
 | [`understand-pr`](skills/understand-pr/) | Understand system context, motivation, and behavior before and after a change |
