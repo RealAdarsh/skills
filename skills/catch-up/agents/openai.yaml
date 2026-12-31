@@ -1,0 +1,4 @@
+interface:
+  display_name: "Catch Up"
+  short_description: "Recover context on unfinished work"
+  default_prompt: "Use $catch-up to tell me what was done on this work, whether it is still needed, and the next step."
